@@ -1,1 +1,1 @@
-Welcome to the Python_For_DataScience wiki!
+Welcome to the Python for Data Science wiki!
